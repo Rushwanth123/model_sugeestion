@@ -1,0 +1,79 @@
+{
+  "_note": "Family-level, deliberately coarse facts. Model versions, prices and benchmarks change quickly: update this file and last_reviewed before relying on it. Order is alphabetical within each group, not a ranking.",
+  "last_reviewed": "UPDATE-ME",
+  "frontier_closed": [
+    {
+      "family": "Claude (Anthropic)",
+      "access": "API and cloud marketplaces only; weights not available",
+      "typical_strengths": ["long-context document work", "agentic coding and tool use", "careful instruction following"],
+      "typical_limits": ["no self-hosting", "per-token cost at scale", "data leaves your environment unless a private cloud deployment is used"]
+    },
+    {
+      "family": "Gemini (Google)",
+      "access": "API and Google Cloud only; weights not available",
+      "typical_strengths": ["very long context", "native multimodal input (text, image, audio, video)", "Google Cloud integration"],
+      "typical_limits": ["no self-hosting", "per-token cost at scale", "data leaves your environment"]
+    },
+    {
+      "family": "GPT (OpenAI)",
+      "access": "API and Azure only; weights not available",
+      "typical_strengths": ["broad general capability", "mature tooling and ecosystem", "strong reasoning variants"],
+      "typical_limits": ["no self-hosting", "per-token cost at scale", "data leaves your environment unless an enterprise or Azure deployment is used"]
+    },
+    {
+      "family": "Grok (xAI)",
+      "access": "API only; weights not available",
+      "typical_strengths": ["general capability", "real-time information integration with X"],
+      "typical_limits": ["smaller ecosystem", "no self-hosting"]
+    }
+  ],
+  "open_weights": [
+    {
+      "family": "DeepSeek",
+      "license_note": "Check the specific release license",
+      "typical_strengths": ["strong reasoning and coding per unit cost", "cheap hosted APIs"],
+      "typical_limits": ["large models need multi-GPU hardware to self-host", "hosted first-party API is operated from China, which matters for some compliance needs"]
+    },
+    {
+      "family": "Gemma (Google)",
+      "license_note": "Custom Gemma terms with use restrictions",
+      "typical_strengths": ["small sizes that run on a laptop or single GPU", "good for fine-tuning and edge use"],
+      "typical_limits": ["lower ceiling on hard reasoning than the largest models"]
+    },
+    {
+      "family": "gpt-oss (OpenAI)",
+      "license_note": "Permissive (Apache 2.0 at release); verify",
+      "typical_strengths": ["reasoning-oriented", "runs on a single high-end GPU at the smaller size"],
+      "typical_limits": ["text-focused", "newer ecosystem"]
+    },
+    {
+      "family": "Llama (Meta)",
+      "license_note": "Llama Community License with usage conditions; not OSI open source",
+      "typical_strengths": ["huge ecosystem and tooling support", "many sizes", "many fine-tunes"],
+      "typical_limits": ["license conditions for very large services", "top-end quality varies by release"]
+    },
+    {
+      "family": "Mistral / Mixtral",
+      "license_note": "Varies: some Apache 2.0, some research or commercial-restricted",
+      "typical_strengths": ["efficient mid-size models", "strong European-hosted options", "good multilingual coverage"],
+      "typical_limits": ["license differs per model", "top models are often closed"]
+    },
+    {
+      "family": "Qwen (Alibaba)",
+      "license_note": "Mostly Apache 2.0; check per model",
+      "typical_strengths": ["wide size range", "strong multilingual and coding variants", "good vision variants"],
+      "typical_limits": ["verify license and provenance policy for regulated use"]
+    }
+  ],
+  "decision_factors": [
+    "task type (coding, reasoning, chat, extraction, RAG, multimodal)",
+    "data sensitivity and where data may be processed",
+    "monthly volume and cost sensitivity",
+    "latency and throughput needs",
+    "need to fine-tune or self-host",
+    "context length needed",
+    "languages",
+    "team ability to run GPU infrastructure",
+    "license constraints"
+  ]
+}
